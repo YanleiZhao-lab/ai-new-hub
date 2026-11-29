@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-11-28 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-11-29 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-11-29 AI News 每日简报](/news/2026-11-29)
+
+
+**2026-11-29** ｜ 16 条动态
+
+- Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists
+- Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations
+- China Has Matched Anthropic in Cybersecurity, Resetting AI Race
+- Character.ai Bankruptcy Auctions 21M Users' Private Conversations
+- Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam
+- Los Angeles schools block Google's AI features, consider dropping products
+- Anthropic denies that Claude is 'trained to sabotage work'
+- OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'
+- Sakana AI's CEO says its homegrown models are about more than Japan's national security
+- The NYT's new AI columnist was paid by an Anthropic investor
 
 
 ## [2026-11-28 AI News 每日简报](/news/2026-11-28)
@@ -108,10 +125,3 @@ sidebar_position: 1
 - Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator
 - AI Supply Chain Security: What Canary Tokens Found
 - Current Efforts Aren't Enough to Slow the AI Cyber Virus
-
-
-## [2026-11-22 AI News 每日简报](/news/2026-11-22)
-
-
-**2026-11-22** ｜ 0 条动态
-
