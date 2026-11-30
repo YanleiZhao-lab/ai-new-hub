@@ -5,7 +5,14 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-11-29 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-11-30 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-11-30 AI News 每日简报](/news/2026-11-30)
+
+
+**2026-11-30** ｜ 0 条动态
+
 
 
 ## [2026-11-29 AI News 每日简报](/news/2026-11-29)
@@ -108,20 +115,3 @@ sidebar_position: 1
 - Nvidia employees greet Jensen Huang like a hero as he returns to company's HQ
 - 16-Year-Old Founded an AI Missile Startup. He's Targeting 'Cost per Kill'
 - Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses
-
-
-## [2026-11-23 AI News 每日简报](/news/2026-11-23)
-
-
-**2026-11-23** ｜ 13 条动态
-
-- OpenAI’s chief scientist has thoughts on how to limit AI development
-- Why data centers are at the center of the Big Tech backlash
-- A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth
-- What Happened in Fall 2026: AI and P vs. NP
-- Harvard CS 2881R AI Safety
-- AI is becoming a disaster for the climate
-- AI People Are Extremely Rich
-- Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator
-- AI Supply Chain Security: What Canary Tokens Found
-- Current Efforts Aren't Enough to Slow the AI Cyber Virus
