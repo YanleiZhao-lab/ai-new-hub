@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-11-30 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-01 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-01 AI News 每日简报](/news/2026-12-01)
+
+
+**2026-12-01** ｜ 15 条动态
+
+- Anthropic delays its next AI model as Amodei calls for laws to slow the frontier
+- OpenAI echoes Anthropic's call to pace AI, minus the details
+- Google backtracks on controversial AI training policy
+- Nvidia tightens chip controls with new hires and tracking requirements
+- Taiwan's Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia
+- Amazon Launches AI-Native Docs, Sheets, Slides to Challenge Microsoft and Google
+- Apple strikes deals with news publishers to make Siri AI more useful
+- New AI-driven chemistry discovery points the way to 'alien science'
+- OpenAI's latest model cracked a historical mystery. That's a warning for the future.
+- This startup uses AI to predict building and bridge collapses from space
 
 
 ## [2026-11-30 AI News 每日简报](/news/2026-11-30)
@@ -98,20 +115,3 @@ sidebar_position: 1
 - Dell's AI server backlog hits $132.3B as AI orders reach $60.2B
 - Show HN: Zarvie AI OS. Guess built in which language?
 - Dimensional – Load testing for AI features that measures answer quality
-
-
-## [2026-11-24 AI News 每日简报](/news/2026-11-24)
-
-
-**2026-11-24** ｜ 12 条动态
-
-- Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes
-- The AI bubble is deflating and that's good news
-- The AI bubble hasn't burst, but it has significantly deflated
-- US to blacklist Asian AI firm Megaspeed
-- Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal
-- Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist
-- Supertake raises $20M to let AI agents turn your market predictions into stock portfolios
-- Nvidia employees greet Jensen Huang like a hero as he returns to company's HQ
-- 16-Year-Old Founded an AI Missile Startup. He's Targeting 'Cost per Kill'
-- Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses
