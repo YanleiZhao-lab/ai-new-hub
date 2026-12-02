@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-01 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-02 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-02 AI News 每日简报](/news/2026-12-02)
+
+
+**2026-12-02** ｜ 13 条动态
+
+- The unfolding Jensen Huang scandal: a timeline
+- Huang defends China chip strategy, denies national security violations
+- Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'
+- Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M
+- Meta's Muse Charm is officially on sale
+- You can now use Claude by talking to your Apple Watch
+- OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+- HarnessBoard: A living tracker of AI coding agent and model prices
+- There's a lot of open-source robotics data all of a sudden
+- SafeWorld and Nvidia launch safety benchmark for AI-powered robots
 
 
 ## [2026-12-01 AI News 每日简报](/news/2026-12-01)
@@ -98,20 +115,3 @@ sidebar_position: 1
 - AI data centers are becoming harder to build, and neoclouds are feeling it
 - Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI
 - Cloudflare AI Search for Agents
-
-
-## [2026-11-25 AI News 每日简报](/news/2026-11-25)
-
-
-**2026-11-25** ｜ 11 条动态
-
-- The Chinese AI app Talkie engineered to hook kids and mine their data
-- Show HN: End User, a game about smuggling AI chips past export controls
-- Compare AI Model Intelligence Levels
-- Why supervision does not scale with the AI coding agents
-- Using AI Without Losing Your Humanity
-- Jensen Huang still thinks a succession plan creates unnecessary hierarchy
-- AI is moving way too fast (Nate Silver)
-- Dell's AI server backlog hits $132.3B as AI orders reach $60.2B
-- Show HN: Zarvie AI OS. Guess built in which language?
-- Dimensional – Load testing for AI features that measures answer quality
