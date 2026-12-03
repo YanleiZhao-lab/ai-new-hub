@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-02 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-03 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-03 AI News 每日简报](/news/2026-12-03)
+
+
+**2026-12-03** ｜ 10 条动态
+
+- Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll
+- Apple Strikes Siri AI Deals with News Outlets Including CNN, LA Times
+- Nvidia CEO Jensen Huang concedes AI chips being smuggled to China
+- Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
+- Perplexity caught an autonomous AI hacker trying to steal tokens
+- AI software factories still need human help, says Sonar CEO Tariq Shaukat
+- Instagram cracks down on undisclosed realistic AI-generated content
+- OpenAI rolls out Dots agent to ChatGPT Plus
+- AWS is making Anthropic Claude available on-premises for the first time
+- Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
 
 
 ## [2026-12-02 AI News 每日简报](/news/2026-12-02)
@@ -98,20 +115,3 @@ sidebar_position: 1
 - You are mad at AI for the wrong reasons
 - A Warning About AI to My Loved Ones
 - US chip curbs, distillation crackdown threaten Chinese AI model development
-
-
-## [2026-11-26 AI News 每日简报](/news/2026-11-26)
-
-
-**2026-11-26** ｜ 15 条动态
-
-- S&P considers Nvidia credit downgrade over governance and 'key man' risks
-- OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work
-- Anthropic's Dario Amodei calls accusations of surrendering human control to AI 'absurd'
-- Want to buy your kid an AI toy this Christmas? Not in New York
-- Character.AI's plan to auction off users' private chats challenged by state AGs
-- Jensen Huang broke Nvidia's code of conduct, and his employees may not forget it
-- Amazon and Meta reportedly in talks to lift blockade on AI agent Muse
-- AI data centers are becoming harder to build, and neoclouds are feeling it
-- Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI
-- Cloudflare AI Search for Agents
