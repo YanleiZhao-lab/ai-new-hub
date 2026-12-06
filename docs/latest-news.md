@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-05 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-06 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-06 AI News 每日简报](/news/2026-12-06)
+
+
+**2026-12-06** ｜ 12 条动态
+
+- OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'
+- YouTube says it's cutting off 'fully AI' tracks from subscription payouts
+- Jensen Huang does not recall
+- In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+- OpenAI's annualized revenue reportedly hovers at $50B
+- How Could AI Kill All Humans?
+- The AI backlash has arrived. Silicon Valley refuses to blink
+- DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers
+- AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown
+- AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns
 
 
 ## [2026-12-05 AI News 每日简报](/news/2026-12-05)
@@ -78,20 +95,3 @@ sidebar_position: 1
 
 **2026-11-30** ｜ 0 条动态
 
-
-
-## [2026-11-29 AI News 每日简报](/news/2026-11-29)
-
-
-**2026-11-29** ｜ 16 条动态
-
-- Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists
-- Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations
-- China Has Matched Anthropic in Cybersecurity, Resetting AI Race
-- Character.ai Bankruptcy Auctions 21M Users' Private Conversations
-- Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam
-- Los Angeles schools block Google's AI features, consider dropping products
-- Anthropic denies that Claude is 'trained to sabotage work'
-- OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'
-- Sakana AI's CEO says its homegrown models are about more than Japan's national security
-- The NYT's new AI columnist was paid by an Anthropic investor
