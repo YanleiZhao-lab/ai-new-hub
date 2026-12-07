@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-06 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-07 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-07 AI News 每日简报](/news/2026-12-07)
+
+
+**2026-12-07** ｜ 11 条动态
+
+- Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+- SNL lampoons the 'bipartisan whoopass' of Jensen Huang's Senate hearing
+- Attorney General Todd Blanche doesn't think Nvidia committed any crimes
+- Pangram CEO says we should 'not pretend' its AI detector is 'infallible'
+- NSA Mulls Curbs on AI Cryptography Research
+- Tidal Is Building a Safe Haven from AI Music Slop
+- Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser
+- Sylvia Serfaty: Expert commentaries on AI-generated math proofs
+- Further, Not Faster: Advice for Early-Career Scientists in the Age of AI
+- Programming existed before code. It will survive AI too
 
 
 ## [2026-12-06 AI News 每日简报](/news/2026-12-06)
@@ -88,10 +105,3 @@ sidebar_position: 1
 - New AI-driven chemistry discovery points the way to 'alien science'
 - OpenAI's latest model cracked a historical mystery. That's a warning for the future.
 - This startup uses AI to predict building and bridge collapses from space
-
-
-## [2026-11-30 AI News 每日简报](/news/2026-11-30)
-
-
-**2026-11-30** ｜ 0 条动态
-
