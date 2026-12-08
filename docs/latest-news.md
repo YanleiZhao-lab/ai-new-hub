@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-07 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-08 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-08 AI News 每日简报](/news/2026-12-08)
+
+
+**2026-12-08** ｜ 12 条动态
+
+- Instinct and DoorDash team up for agent-led deliveries
+- Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
+- Suno wants to redefine what counts as AI-generated music with new label
+- OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
+- Tesla, SpaceX call off merger over disagreements on valuation
+- Cohere updates its open source transcription model, launches a nano version
+- QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety
+- Authentication Immune to AI and Shor, Running at 457k Proofs/SEC
+- Bitcoin steadies above near-3-year low, but worries over AI risks persist
+- Artificial Eschatology: Rereading 'The Religion of Technology' in the Age of AI
 
 
 ## [2026-12-07 AI News 每日简报](/news/2026-12-07)
@@ -88,20 +105,3 @@ sidebar_position: 1
 - HarnessBoard: A living tracker of AI coding agent and model prices
 - There's a lot of open-source robotics data all of a sudden
 - SafeWorld and Nvidia launch safety benchmark for AI-powered robots
-
-
-## [2026-12-01 AI News 每日简报](/news/2026-12-01)
-
-
-**2026-12-01** ｜ 15 条动态
-
-- Anthropic delays its next AI model as Amodei calls for laws to slow the frontier
-- OpenAI echoes Anthropic's call to pace AI, minus the details
-- Google backtracks on controversial AI training policy
-- Nvidia tightens chip controls with new hires and tracking requirements
-- Taiwan's Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia
-- Amazon Launches AI-Native Docs, Sheets, Slides to Challenge Microsoft and Google
-- Apple strikes deals with news publishers to make Siri AI more useful
-- New AI-driven chemistry discovery points the way to 'alien science'
-- OpenAI's latest model cracked a historical mystery. That's a warning for the future.
-- This startup uses AI to predict building and bridge collapses from space
