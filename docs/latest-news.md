@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-08 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-09 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-09 AI News 每日简报](/news/2026-12-09)
+
+
+**2026-12-09** ｜ 14 条动态
+
+- Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers
+- Microsoft calls for urgent safety laws, says AI is slipping beyond our control
+- What to know about neuralese, the secret language only AI understands
+- The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
+- Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+- Google's Nano Banana 3 adds layers to take on pro image editing
+- Canva launches Cora, a new AI assistant, after layoffs and slowing growth
+- US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
+- Interesting fact: Nvidia took Enron's place on the S&P 500
+- Cracks Emerge in Memory Supercycle After Threats to AI Demand
 
 
 ## [2026-12-08 AI News 每日简报](/news/2026-12-08)
@@ -88,20 +105,3 @@ sidebar_position: 1
 - OpenAI rolls out Dots agent to ChatGPT Plus
 - AWS is making Anthropic Claude available on-premises for the first time
 - Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
-
-
-## [2026-12-02 AI News 每日简报](/news/2026-12-02)
-
-
-**2026-12-02** ｜ 13 条动态
-
-- The unfolding Jensen Huang scandal: a timeline
-- Huang defends China chip strategy, denies national security violations
-- Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'
-- Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M
-- Meta's Muse Charm is officially on sale
-- You can now use Claude by talking to your Apple Watch
-- OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
-- HarnessBoard: A living tracker of AI coding agent and model prices
-- There's a lot of open-source robotics data all of a sudden
-- SafeWorld and Nvidia launch safety benchmark for AI-powered robots
