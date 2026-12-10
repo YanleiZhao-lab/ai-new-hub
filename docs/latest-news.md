@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-09 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-10 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-10 AI News 每日简报](/news/2026-12-10)
+
+
+**2026-12-10** ｜ 12 条动态
+
+- Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%
+- Former product chief at X launches trust infrastructure startup called Foil
+- AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
+- Nvidia has reduced CEO Jensen Huang's salary to $1
+- World Mechanics launches with $30 million to peer inside the AI that powers robots
+- Senator Hawley introduces a data center moratorium bill, the first from a Republican
+- AI's Jevons paradox may be losing steam
+- Claude's new explore page will let you find artifacts created by your colleagues
+- As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger
+- Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
 
 
 ## [2026-12-09 AI News 每日简报](/news/2026-12-09)
@@ -88,20 +105,3 @@ sidebar_position: 1
 
 **2026-12-04** ｜ 0 条动态
 
-
-
-## [2026-12-03 AI News 每日简报](/news/2026-12-03)
-
-
-**2026-12-03** ｜ 10 条动态
-
-- Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll
-- Apple Strikes Siri AI Deals with News Outlets Including CNN, LA Times
-- Nvidia CEO Jensen Huang concedes AI chips being smuggled to China
-- Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
-- Perplexity caught an autonomous AI hacker trying to steal tokens
-- AI software factories still need human help, says Sonar CEO Tariq Shaukat
-- Instagram cracks down on undisclosed realistic AI-generated content
-- OpenAI rolls out Dots agent to ChatGPT Plus
-- AWS is making Anthropic Claude available on-premises for the first time
-- Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents
