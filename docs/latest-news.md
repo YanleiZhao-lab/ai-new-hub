@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-10 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-11 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-11 AI News 每日简报](/news/2026-12-11)
+
+
+**2026-12-11** ｜ 12 条动态
+
+- Google engineer resigns over 'reckless pace of AI development'
+- Here is Jensen Huang's plan to stop Nvidia chip diversion
+- Dario: "Jensen Huang and Zuckerberg don't grok the complexity of AI systems"
+- Recursive self-improvement and the pace of AI progress
+- Understanding the Acceleration in AI Capabilities
+- AI Does Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem
+- Gemini in Chrome can now automatically apply saved AI skills
+- Instinct brings its AI agent to Google Messages with RCS support
+- Nscale's Anthropic data center on hold as Nvidia's austerity bites
+- Palantir alums hit $1.35B valuation betting on what AI coding tools miss
 
 
 ## [2026-12-10 AI News 每日简报](/news/2026-12-10)
@@ -97,11 +114,4 @@ sidebar_position: 1
 
 
 **2026-12-05** ｜ 0 条动态
-
-
-
-## [2026-12-04 AI News 每日简报](/news/2026-12-04)
-
-
-**2026-12-04** ｜ 0 条动态
 
