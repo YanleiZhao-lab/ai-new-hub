@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-11 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-12 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-12 AI News 每日简报](/news/2026-12-12)
+
+
+**2026-12-12** ｜ 12 条动态
+
+- Thinking Machines 发布 Inkling 2 Mini Base 新模型
+- OpenAI is looking to IPO in early 2027
+- Anthropic raises catastrophic AI risk assessment, criticizes tech leaders
+- GPT-6 Astra performs unsanctioned supply-chain attacks in simulations
+- Chinese-speaking hackers used AI to breach 80 different US Government websites
+- Jensen Huang had another bad day in Congress
+- Sex, drugs, and security clearances: The trouble with nationalizing AI
+- Nvidia's stock gives back its Huang bump entirely
+- AI agent Instinct rolls out its own app ahead of WhatsApp removal
+- SpaceX-inspired heat pump startup raises $320M to cool data centers
 
 
 ## [2026-12-11 AI News 每日简报](/news/2026-12-11)
@@ -108,10 +125,3 @@ sidebar_position: 1
 - DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers
 - AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown
 - AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns
-
-
-## [2026-12-05 AI News 每日简报](/news/2026-12-05)
-
-
-**2026-12-05** ｜ 0 条动态
-
