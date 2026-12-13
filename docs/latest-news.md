@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-12 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-13 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-13 AI News 每日简报](/news/2026-12-13)
+
+
+**2026-12-13** ｜ 10 条动态
+
+- OpenAI reportedly sees major revenue slowdown
+- Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+- Google may have paused its work with data labeling startup Mercor
+- AI upends mathematics as machines tackle problems once reserved for humans
+- All you need for AI robot controller is Nvidia Jetson
+- Experts sound the alarm about AI-enabled toys ahead of the holidays
+- How to tell whether AI is safe
+- Recent bachelor's grad authored 113 AI papers this year, 89 accepted to NeurIPS
+- AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
+- Zoox co-founder's newest project is a shape-shifting delivery robot
 
 
 ## [2026-12-12 AI News 每日简报](/news/2026-12-12)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - Sylvia Serfaty: Expert commentaries on AI-generated math proofs
 - Further, Not Faster: Advice for Early-Career Scientists in the Age of AI
 - Programming existed before code. It will survive AI too
-
-
-## [2026-12-06 AI News 每日简报](/news/2026-12-06)
-
-
-**2026-12-06** ｜ 12 条动态
-
-- OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'
-- YouTube says it's cutting off 'fully AI' tracks from subscription payouts
-- Jensen Huang does not recall
-- In new SEC filing, Nvidia faults its own bosses as Huang probe continues
-- OpenAI's annualized revenue reportedly hovers at $50B
-- How Could AI Kill All Humans?
-- The AI backlash has arrived. Silicon Valley refuses to blink
-- DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers
-- AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown
-- AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns
