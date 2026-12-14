@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-13 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-14 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-14 AI News 每日简报](/news/2026-12-14)
+
+
+**2026-12-14** ｜ 10 条动态
+
+- AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem
+- Neuralese: Why Microsoft is worried about how AI agents communicate
+- Claude users' biggest request is AI safety
+- Google engineer resigns over 'reckless pace of AI development'
+- Kaiser nurses set to strike over AI
+- The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China
+- What Decides Who AI Answer Engines Name and Cite
+- In 2027, Apple could launch smart glasses and so many iPhones
+- Researchers found that video games like Tetris can hinder AI cyberattacks
+- There's more to the AI viking slop that's circulating the internet
 
 
 ## [2026-12-13 AI News 每日简报](/news/2026-12-13)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - Authentication Immune to AI and Shor, Running at 457k Proofs/SEC
 - Bitcoin steadies above near-3-year low, but worries over AI risks persist
 - Artificial Eschatology: Rereading 'The Religion of Technology' in the Age of AI
-
-
-## [2026-12-07 AI News 每日简报](/news/2026-12-07)
-
-
-**2026-12-07** ｜ 11 条动态
-
-- Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
-- SNL lampoons the 'bipartisan whoopass' of Jensen Huang's Senate hearing
-- Attorney General Todd Blanche doesn't think Nvidia committed any crimes
-- Pangram CEO says we should 'not pretend' its AI detector is 'infallible'
-- NSA Mulls Curbs on AI Cryptography Research
-- Tidal Is Building a Safe Haven from AI Music Slop
-- Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser
-- Sylvia Serfaty: Expert commentaries on AI-generated math proofs
-- Further, Not Faster: Advice for Early-Career Scientists in the Age of AI
-- Programming existed before code. It will survive AI too
