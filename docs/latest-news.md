@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-14 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-15 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-15 AI News 每日简报](/news/2026-12-15)
+
+
+**2026-12-15** ｜ 10 条动态
+
+- Cloudflare Announces $8.6B Agreement with Leading AI Company
+- Google suspends work with AI data labeling startup Mercor
+- Perplexity raises at $35 billion valuation with participation from Nvidia
+- OpenAI's Skydive offers high-speed voice-controlled computer use
+- Google's new Gemini agent takes on Muse and Instinct
+- Apple says Siri Recap and Live Rewind won't ship with its latest software update
+- Kara raises $8.2M to cool AI chips with lab-grown diamonds
+- Isolating, observing and controlling AI agents
+- Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5
+- AI Agents Guide Robot to Paint with More Dynamic Brushstrokes
 
 
 ## [2026-12-14 AI News 每日简报](/news/2026-12-14)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
 - Interesting fact: Nvidia took Enron's place on the S&P 500
 - Cracks Emerge in Memory Supercycle After Threats to AI Demand
-
-
-## [2026-12-08 AI News 每日简报](/news/2026-12-08)
-
-
-**2026-12-08** ｜ 12 条动态
-
-- Instinct and DoorDash team up for agent-led deliveries
-- Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
-- Suno wants to redefine what counts as AI-generated music with new label
-- OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
-- Tesla, SpaceX call off merger over disagreements on valuation
-- Cohere updates its open source transcription model, launches a nano version
-- QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety
-- Authentication Immune to AI and Shor, Running at 457k Proofs/SEC
-- Bitcoin steadies above near-3-year low, but worries over AI risks persist
-- Artificial Eschatology: Rereading 'The Religion of Technology' in the Age of AI
