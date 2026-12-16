@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-15 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-16 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-16 AI News 每日简报](/news/2026-12-16)
+
+
+**2026-12-16** ｜ 10 条动态
+
+- Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+- AI Hacking Agents Got Distracted by Games and Built Bots to Play Them
+- Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation
+- Nvidia is latest to challenge Jev with its first open weight decision model
+- A new kind of cyberattack is targeting coding agents
+- AI agents are running into a busywork problem
+- Nvidia reportedly pauses AI chip shipments to China
+- To boost AI capacity, Pentagon requests $50B for computing power
+- Why AI Must Remain an Open Science
+- UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct
 
 
 ## [2026-12-15 AI News 每日简报](/news/2026-12-15)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - Claude's new explore page will let you find artifacts created by your colleagues
 - As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger
 - Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
-
-
-## [2026-12-09 AI News 每日简报](/news/2026-12-09)
-
-
-**2026-12-09** ｜ 14 条动态
-
-- Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers
-- Microsoft calls for urgent safety laws, says AI is slipping beyond our control
-- What to know about neuralese, the secret language only AI understands
-- The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
-- Anthropic bans use of Claude to research vulnerabilities in widely used encryption
-- Google's Nano Banana 3 adds layers to take on pro image editing
-- Canva launches Cora, a new AI assistant, after layoffs and slowing growth
-- US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
-- Interesting fact: Nvidia took Enron's place on the S&P 500
-- Cracks Emerge in Memory Supercycle After Threats to AI Demand
