@@ -5,7 +5,14 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-16 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-17 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-17 AI News 每日简报](/news/2026-12-17)
+
+
+**2026-12-17** ｜ 0 条动态
+
 
 
 ## [2026-12-16 AI News 每日简报](/news/2026-12-16)
@@ -108,20 +115,3 @@ sidebar_position: 1
 - Instinct brings its AI agent to Google Messages with RCS support
 - Nscale's Anthropic data center on hold as Nvidia's austerity bites
 - Palantir alums hit $1.35B valuation betting on what AI coding tools miss
-
-
-## [2026-12-10 AI News 每日简报](/news/2026-12-10)
-
-
-**2026-12-10** ｜ 12 条动态
-
-- Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%
-- Former product chief at X launches trust infrastructure startup called Foil
-- AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
-- Nvidia has reduced CEO Jensen Huang's salary to $1
-- World Mechanics launches with $30 million to peer inside the AI that powers robots
-- Senator Hawley introduces a data center moratorium bill, the first from a Republican
-- AI's Jevons paradox may be losing steam
-- Claude's new explore page will let you find artifacts created by your colleagues
-- As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger
-- Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
