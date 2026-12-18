@@ -29,7 +29,28 @@ def extract_briefing(path: Path):
     text = path.read_text(encoding="utf-8")
     date_m = re.search(r"\*\*Date\*\*:\s*(\d{4}-\d{2}-\d{2})", text)
     date = date_m.group(1) if date_m else path.stem
-    titles = re.findall(r"^###\s+\[([^\]]+)\]\(", text, flags=re.M)
+    # Format A: ### [Title](url)
+    titles = re.findall(r"^###\s+\[([^\]]+)\]\(([^)]+)\)", text, flags=re.M)
+    if not titles:
+        # Format B: ### N. Title  ... followed by "- **链接**: url"
+        lines = text.splitlines()
+        pending = None
+        for line in lines:
+            m = re.match(r"^###\s+\d+\.\s+(.+?)\s*$", line)
+            if m:
+                pending = m.group(1)
+                continue
+            if pending:
+                lm = re.match(r"\s*-\s*\*\*链接\*\*:\s*(\S+)", line)
+                if lm:
+                    titles.append((pending, lm.group(1)))
+                    pending = None
+                    continue
+                if line.startswith("###") or line.startswith("## "):
+                    titles.append((pending, ""))
+                    pending = None
+        if pending:
+            titles.append((pending, ""))
     return date, titles
 
 
@@ -42,7 +63,8 @@ def main():
         parts.append(f"\n## [{date} AI News 每日简报](/news/{date})\n")
         parts.append(f"\n**{date}** ｜ {len(titles)} 条动态\n")
         for t in titles[:MAX_BULLETS]:
-            parts.append(f"- {t}")
+            title, url = t if isinstance(t, tuple) else (t, "")
+            parts.append(f"- [{title}]({url})" if url else f"- {title}")
         parts.append("")
     OUT.write_text("\n".join(parts), encoding="utf-8")
     print(f"OK: wrote {OUT} ({len(files[:MAX_DAYS])} briefings indexed)")
