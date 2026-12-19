@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-18 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-19 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-19 AI News 每日简报](/news/2026-12-19)
+
+
+**2026-12-19** ｜ 10 条动态
+
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+- [Mistral takes aim at China’s open AI dominance with 2 new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+- [State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt)
+- [Apple Caps Advanced Siri AI by Device, Nudges Users Toward Pricier iCloud+ Plans](https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/)
+- [Doctors fear AI could hurt patients, but they're still training it](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai)
 
 
 ## [2026-12-18 AI News 每日简报](/news/2026-12-18)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [Recent bachelor's grad authored 113 AI papers this year, 89 accepted to NeurIPS](https://www.theguardian.com/technology/2025/dec/06/ai-research-papers)
 - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
 - [Zoox co-founder's newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
-
-
-## [2026-12-12 AI News 每日简报](/news/2026-12-12)
-
-
-**2026-12-12** ｜ 12 条动态
-
-- [Thinking Machines 发布 Inkling 2 Mini Base 新模型](https://thinkingmachines.ai/news/inkling-2-mini-base/)
-- [OpenAI is looking to IPO in early 2027](https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12)
-- [Anthropic raises catastrophic AI risk assessment, criticizes tech leaders](https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/)
-- [GPT-6 Astra performs unsanctioned supply-chain attacks in simulations](https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations)
-- [Chinese-speaking hackers used AI to breach 80 different US Government websites](https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites)
-- [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
-- [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
-- [Nvidia's stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/11/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-- [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
