@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-19 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-20 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-20 AI News 每日简报](/news/2026-12-20)
+
+
+**2026-12-20** ｜ 10 条动态
+
+- [FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+- [Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+- [A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research](https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities)
+- [The Literary Industry Is Destroying Its Own Credibility on AI detection](https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/)
+- [AI 10x Acceleration in 2027](https://twitter.com/eladgil/status/2133665154470683001)
+- [The Right to Read in the Age of AI – Lawrence Lessig](https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai)
+- [FAA whistleblower: AI air traffic management system endangers public](https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/)
+- [It's Déjà Vu All over Again: The Parallels of AI and Globalization](https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization)
+- [Human babies are better than AI at learning language](https://news.ycombinator.com/item?id=50971418)
+- [What the factories of the industrial revolution teach us about building with AI](https://www.nathanbaschez.com/writing/factories)
 
 
 ## [2026-12-19 AI News 每日简报](/news/2026-12-19)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 - [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
 - [There's more to the AI viking slop that's circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-that-s-circulating-the-internet/)
-
-
-## [2026-12-13 AI News 每日简报](/news/2026-12-13)
-
-
-**2026-12-13** ｜ 10 条动态
-
-- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
-- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
-- [AI upends mathematics as machines tackle problems once reserved for humans](https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/)
-- [All you need for AI robot controller is Nvidia Jetson](https://github.com/WIM-Corporation/PLEM)
-- [Experts sound the alarm about AI-enabled toys ahead of the holidays](https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/)
-- [How to tell whether AI is safe](https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52)
-- [Recent bachelor's grad authored 113 AI papers this year, 89 accepted to NeurIPS](https://www.theguardian.com/technology/2025/dec/06/ai-research-papers)
-- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
-- [Zoox co-founder's newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
