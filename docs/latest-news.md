@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-20 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-21 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-21 AI News 每日简报](/news/2026-12-21)
+
+
+**2026-12-21** ｜ 10 条动态
+
+- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+- ['Strict liability': The legal standard states are using to try to rein in AI](https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348)
+- [a16z's Martin Casado has been so successful in AI, he's building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+- [Reducing Insider Risk at Frontier AI Labs](https://www.rand.org/pubs/research_reports/RRA5162-1.html)
+- [Lex Fridman: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming](https://www.youtube.com/watch?v=Ghu6Od2nCuA)
+- [He studied AI's inner mind at Google – wants the world to know what he's seeing](https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/)
+- [Using AI agents to test a bank's security](https://monzo.com/blog/using-ai-agents-to-test-our-banks-security)
+- ['Dune' director says 'there's no AI in the film'](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+- [Modelling agencies urge fashion brands to disclose use of AI-generated models](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models)
 
 
 ## [2026-12-20 AI News 每日简报](/news/2026-12-20)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [Isolating, observing and controlling AI agents](https://netflixtechblog.medium.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7)
 - [Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5](https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/)
 - [AI Agents Guide Robot to Paint with More Dynamic Brushstrokes](https://spectrum.ieee.org/ai-painting-dynamic-brushstroke)
-
-
-## [2026-12-14 AI News 每日简报](/news/2026-12-14)
-
-
-**2026-12-14** ｜ 10 条动态
-
-- [AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
-- [Neuralese: Why Microsoft is worried about how AI agents communicate](https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html)
-- [Claude users' biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
-- [Google engineer resigns over 'reckless pace of AI development'](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-- [Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/)
-- [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f)
-- [What Decides Who AI Answer Engines Name and Cite](https://www.rankmonster.ai/research/who-gets-named-and-cited)
-- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
-- [There's more to the AI viking slop that's circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-that-s-circulating-the-internet/)
