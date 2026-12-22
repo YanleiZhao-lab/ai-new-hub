@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-21 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-22 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-22 AI News 每日简报](/news/2026-12-22)
+
+
+**2026-12-22** ｜ 13 条动态
+
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+- [Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
+- [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
+- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
+- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
+- [OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+- [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
+- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 
 
 ## [2026-12-21 AI News 每日简报](/news/2026-12-21)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [To boost AI capacity, Pentagon requests $50B for computing power](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/)
 - [Why AI Must Remain an Open Science](https://x.com/drfeifei/status/2132898744165392806)
 - [UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
-
-
-## [2026-12-15 AI News 每日简报](/news/2026-12-15)
-
-
-**2026-12-15** ｜ 10 条动态
-
-- [Cloudflare Announces $8.6B Agreement with Leading AI Company](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/)
-- [Google suspends work with AI data labeling startup Mercor](https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/)
-- [Perplexity raises at $35 billion valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
-- [OpenAI's Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
-- [Google's new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)
-- [Apple says Siri Recap and Live Rewind won't ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
-- [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
-- [Isolating, observing and controlling AI agents](https://netflixtechblog.medium.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7)
-- [Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5](https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/)
-- [AI Agents Guide Robot to Paint with More Dynamic Brushstrokes](https://spectrum.ieee.org/ai-painting-dynamic-brushstroke)
