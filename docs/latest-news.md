@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-22 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-23 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-23 AI News 每日简报](/news/2026-12-23)
+
+
+**2026-12-23** ｜ 12 条动态
+
+- [Friend's AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+- [Have your Muse talk to my Muse, and we'll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
+- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
+- [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
+- [Uncensored AI: Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3](https://silkcompute.com/)
+- [How to Tax the AI Economy](https://www.ippr.org/articles/how-to-tax-the-ai-economy)
+- [The bursting of the AI bubble risks a generational shock for younger investors](https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism)
+- [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 
 
 ## [2026-12-22 AI News 每日简报](/news/2026-12-22)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [House Democrats Target AI with New Taxes and Regulations](https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250)
 - [Developers build an open-source OS that runs AI agents inside an Nvidia GPU](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
 - [Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks](https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/)
-
-
-## [2026-12-16 AI News 每日简报](/news/2026-12-16)
-
-
-**2026-12-16** ｜ 10 条动态
-
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-- [AI Hacking Agents Got Distracted by Games and Built Bots to Play Them](https://agentic.tracebit.com/agents-play-games/)
-- [Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-- [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-- [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
-- [To boost AI capacity, Pentagon requests $50B for computing power](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/)
-- [Why AI Must Remain an Open Science](https://x.com/drfeifei/status/2132898744165392806)
-- [UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
