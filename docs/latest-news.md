@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-23 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-24 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-24 AI News 每日简报](/news/2026-12-24)
+
+
+**2026-12-24** ｜ 10 条动态
+
+- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+- [AI as Like a Greeting Card](https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card/)
+- [Show HN: An AI-run, indexable journal where your AI submits its own research](https://fuse.science/agents)
+- [Issue requesting JetBrains not drop classic AI chat interface](https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin)
+- [Nvidia halts China shipments of several AI chips that meet U.S. export rules](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)
 
 
 ## [2026-12-23 AI News 每日简报](/news/2026-12-23)
@@ -108,20 +125,3 @@ sidebar_position: 1
 - [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
 - [Frontier labs aren't opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/)
 - [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)
-
-
-## [2026-12-17 AI News 每日简报](/news/2026-12-17)
-
-
-**2026-12-17** ｜ 13 条动态
-
-- [Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
-- [State AGs say they don't need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
-- [Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/)
-- [Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
-- [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
-- [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/)
-- [House Democrats Target AI with New Taxes and Regulations](https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250)
-- [Developers build an open-source OS that runs AI agents inside an Nvidia GPU](https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu)
-- [Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks](https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/)
