@@ -5,7 +5,17 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-24 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-25 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-25 AI News 每日简报](/news/2026-12-25)
+
+
+**2026-12-25** ｜ 3 条动态
+
+- Your AI Agents Need a Permission Slip. Who's Signing It?
+- The Threat from AI to the Infrastructure of Daily Life
+- Popular To-Do App Things Now Works with ChatGPT and Claude
 
 
 ## [2026-12-24 AI News 每日简报](/news/2026-12-24)
@@ -108,20 +118,3 @@ sidebar_position: 1
 - [State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt)
 - [Apple Caps Advanced Siri AI by Device, Nudges Users Toward Pricier iCloud+ Plans](https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/)
 - [Doctors fear AI could hurt patients, but they're still training it](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai)
-
-
-## [2026-12-18 AI News 每日简报](/news/2026-12-18)
-
-
-**2026-12-18** ｜ 12 条动态
-
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-- [Mistral takes aim at China's open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
-- [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
-- [Meta's Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
-- [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
-- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-- [Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
-- [Frontier labs aren't opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/)
-- [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)
