@@ -5,7 +5,17 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-25 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-26 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-26 AI News 每日简报](/news/2026-12-26)
+
+
+**2026-12-26** ｜ 3 条动态
+
+- 暴露的服务器揭示 AI Agent 正在瞄准美国政府
+- 打造私人 AI HomeLab：本地化 AI 基础设施实践
+- 为 OpenAI 的"反资本主义诗人" AI Agent 辩护
 
 
 ## [2026-12-25 AI News 每日简报](/news/2026-12-25)
@@ -101,20 +111,3 @@ sidebar_position: 1
 - [It's Déjà Vu All over Again: The Parallels of AI and Globalization](https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization)
 - [Human babies are better than AI at learning language](https://news.ycombinator.com/item?id=50971418)
 - [What the factories of the industrial revolution teach us about building with AI](https://www.nathanbaschez.com/writing/factories)
-
-
-## [2026-12-19 AI News 每日简报](/news/2026-12-19)
-
-
-**2026-12-19** ｜ 10 条动态
-
-- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
-- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
-- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
-- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
-- [Mistral takes aim at China’s open AI dominance with 2 new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-- [State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt)
-- [Apple Caps Advanced Siri AI by Device, Nudges Users Toward Pricier iCloud+ Plans](https://www.briefs.co/news/apple-caps-advanced-siri-ai-by-device-nudges-users-toward-pr/)
-- [Doctors fear AI could hurt patients, but they're still training it](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai)
