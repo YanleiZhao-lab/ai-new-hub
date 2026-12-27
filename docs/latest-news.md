@@ -5,7 +5,14 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-26 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-27 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-27 AI News 每日简报](/news/2026-12-27)
+
+
+**2026-12-27** ｜ 0 条动态
+
 
 
 ## [2026-12-26 AI News 每日简报](/news/2026-12-26)
@@ -94,20 +101,3 @@ sidebar_position: 1
 - ['Dune' director says 'there's no AI in the film'](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
 - [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
 - [Modelling agencies urge fashion brands to disclose use of AI-generated models](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models)
-
-
-## [2026-12-20 AI News 每日简报](/news/2026-12-20)
-
-
-**2026-12-20** ｜ 10 条动态
-
-- [FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
-- [Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
-- [A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research](https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities)
-- [The Literary Industry Is Destroying Its Own Credibility on AI detection](https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/)
-- [AI 10x Acceleration in 2027](https://twitter.com/eladgil/status/2133665154470683001)
-- [The Right to Read in the Age of AI – Lawrence Lessig](https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai)
-- [FAA whistleblower: AI air traffic management system endangers public](https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/)
-- [It's Déjà Vu All over Again: The Parallels of AI and Globalization](https://www.cfr.org/articles/its-deja-vu-all-over-again-the-parallels-of-ai-and-globalization)
-- [Human babies are better than AI at learning language](https://news.ycombinator.com/item?id=50971418)
-- [What the factories of the industrial revolution teach us about building with AI](https://www.nathanbaschez.com/writing/factories)
