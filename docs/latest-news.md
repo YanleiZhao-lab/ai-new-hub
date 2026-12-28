@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-27 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-28 08:00 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-28 AI News 每日简报](/news/2026-12-28)
+
+
+**2026-12-28** ｜ 12 条动态
+
+- [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.com/news/articles/cr4ggw79p2qvo)
+- [Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+- [Congress "can't keep up" with all the AI bills](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)
+- [EU refuses to surrender frontier AI race to US and China](https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5)
+- [US AI Compute to More Than Quintuple by 2028 🔥](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
+- [Mistral Discovery Launches as Open AI Science Research Team](https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team)
+- [Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+- [AI-powered hack hits over 50 Chinese payment firms, Caixin reports](https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/)
+- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
 
 
 ## [2026-12-27 AI News 每日简报](/news/2026-12-27)
@@ -84,20 +101,3 @@ sidebar_position: 1
 - [OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
 - [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
 - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
-
-
-## [2026-12-21 AI News 每日简报](/news/2026-12-21)
-
-
-**2026-12-21** ｜ 10 条动态
-
-- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
-- ['Strict liability': The legal standard states are using to try to rein in AI](https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348)
-- [a16z's Martin Casado has been so successful in AI, he's building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
-- [Reducing Insider Risk at Frontier AI Labs](https://www.rand.org/pubs/research_reports/RRA5162-1.html)
-- [Lex Fridman: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming](https://www.youtube.com/watch?v=Ghu6Od2nCuA)
-- [He studied AI's inner mind at Google – wants the world to know what he's seeing](https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/)
-- [Using AI agents to test a bank's security](https://monzo.com/blog/using-ai-agents-to-test-our-banks-security)
-- ['Dune' director says 'there's no AI in the film'](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
-- [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
-- [Modelling agencies urge fashion brands to disclose use of AI-generated models](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models)
