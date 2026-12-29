@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-28 08:00 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-29 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-29 AI News 每日简报](/news/2026-12-29)
+
+
+**2026-12-29** ｜ 11 条动态
+
+- [Mistral AI discloses breach, asks users to rotate credentials 🔥](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+- [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)
+- [OWASP LLM v2.0 + NIST AI 600-1 vendor procurement kit & CLI](https://github.com/Aligned-Institute/owasp-llm-procurement-checklist)
+- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+- [AI's gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+- [Microsoft CEO admits he's not convinced AI is improving people's lives](https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off)
+- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+- [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/)
+- [Why AI labs want to slow down](https://twitter.com/machinestein/status/2137566095917846733)
+- [The Fault Lines Under the AI Boom](https://www.innerkore.com/blog/ai-boom-fault-lines/)
 
 
 ## [2026-12-28 AI News 每日简报](/news/2026-12-28)
@@ -84,20 +101,3 @@ sidebar_position: 1
 - [How to Tax the AI Economy](https://www.ippr.org/articles/how-to-tax-the-ai-economy)
 - [The bursting of the AI bubble risks a generational shock for younger investors](https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism)
 - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
-
-
-## [2026-12-22 AI News 每日简报](/news/2026-12-22)
-
-
-**2026-12-22** ｜ 13 条动态
-
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
-- [Google blames 'editorial lapse' for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
-- [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
-- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)
-- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
-- [OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-- [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
-- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
