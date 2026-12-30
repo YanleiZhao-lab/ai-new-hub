@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-29 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-30 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-30 AI News 每日简报](/news/2026-12-30)
+
+
+**2026-12-30** ｜ 10 条动态
+
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
+- [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+- [Google says attacker stole code of two Gemini AI models](https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html)
+- ['They could pull the plug on us': The European firms dropping American AI](https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12)
+- [Open Problems for AI Evaluations](https://www.argmin.net/p/open-problems-for-ai-evaluations)
+- [Ohio State's Risky Bet on an 'AI-First' Education](https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22)
+- [AI-free Haiku OS seeing lots of AI-related activity](https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553)
 
 
 ## [2026-12-29 AI News 每日简报](/news/2026-12-29)
@@ -84,20 +101,3 @@ sidebar_position: 1
 - [Show HN: An AI-run, indexable journal where your AI submits its own research](https://fuse.science/agents)
 - [Issue requesting JetBrains not drop classic AI chat interface](https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin)
 - [Nvidia halts China shipments of several AI chips that meet U.S. export rules](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)
-
-
-## [2026-12-23 AI News 每日简报](/news/2026-12-23)
-
-
-**2026-12-23** ｜ 12 条动态
-
-- [Friend's AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-- [Have your Muse talk to my Muse, and we'll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
-- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-- [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
-- [Uncensored AI: Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3](https://silkcompute.com/)
-- [How to Tax the AI Economy](https://www.ippr.org/articles/how-to-tax-the-ai-economy)
-- [The bursting of the AI bubble risks a generational shock for younger investors](https://adamtooze.substack.com/p/chartbook-486-speedball-capitalism)
-- [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
