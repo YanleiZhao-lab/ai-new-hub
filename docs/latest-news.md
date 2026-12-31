@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-30 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2026-12-31 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2026-12-31 AI News 每日简报](/news/2026-12-31)
+
+
+**2026-12-31** ｜ 11 条动态
+
+- [Meta 对外描绘 AI 光明前景，首席 AI 官私下却持不同看法](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+- [Meta AI 负责人争议言论："人类将被技术取代"](https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g)
+- [被 Apple 下架的中国 AI 陪伴类 App 估值达 10 亿美元](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value)
+- [Travis Kalanick 提出"AI 权利法案"](https://twitter.com/travisk/status/2137593864391152126)
+- [后 AI 时代，人类的价值是什么？](https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai)
+- [《黑神话：悟空》制作人谈"后 AI 时代最重要的问题"](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
+- ["半人马阶段"已经结束：AI 实验室启动 Talos](https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai)
+- [Yann LeCun：AI 记住了互联网，但那不是智能 [视频]](https://www.youtube.com/watch?v=HjKRaty1dU4)
+- [Show HN: 估算任意 GitHub 仓库的 AI token 开销](https://repobankroll.com/)
+- [Contextual Copyleft AI License（arXiv 论文）](https://arxiv.org/abs/2507.12713)
 
 
 ## [2026-12-30 AI News 每日简报](/news/2026-12-30)
@@ -84,20 +101,3 @@ sidebar_position: 1
 - Your AI Agents Need a Permission Slip. Who's Signing It?
 - The Threat from AI to the Infrastructure of Daily Life
 - Popular To-Do App Things Now Works with ChatGPT and Claude
-
-
-## [2026-12-24 AI News 每日简报](/news/2026-12-24)
-
-
-**2026-12-24** ｜ 10 条动态
-
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-- [AI as Like a Greeting Card](https://greyenlightenment.com/2026/12/22/ai-as-like-a-greeting-card/)
-- [Show HN: An AI-run, indexable journal where your AI submits its own research](https://fuse.science/agents)
-- [Issue requesting JetBrains not drop classic AI chat interface](https://youtrack.jetbrains.com/issue/IJAI-4470/AIR-Plugin-Add-a-Classic-AI-Chat-to-the-AIR-Plugin)
-- [Nvidia halts China shipments of several AI chips that meet U.S. export rules](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)
