@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2026-12-31 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2027-01-01 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2027-01-01 AI News 每日简报](/news/2027-01-01)
+
+
+**2027-01-01** ｜ 10 条动态
+
+- [AI 正在创造连专家都觉得"奇怪"的新数学](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+- [The AI Graveyard：2026 年失败与烂尾的 AI 项目清单](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+- [Xcel Energy 与超大规模云厂商签署 AI 数据中心电力协议，投资 80 亿美元](https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/)
+- [2026 年 iTunes 热门歌曲中五分之一为 AI 生成](https://www.showbiz411.com/2026/12/31/itunes-2026-embarrassing-year-ends-with-20-ai-non-human-songs-in-top-100-one-fifth-of-the-chart-made-by-computers)
+- [马斯克称 Grok 5 在 AI 研究辅助能力上"未被削弱"并排名第一](https://twitter.com/elonmusk/status/2138751939575746665)
+- [用 AI 智能体自动化"规划研究"本身（arXiv）](https://arxiv.org/abs/2612.48240)
+- [Science：AI 审查学术论文，是"诚实错误"还是"造假"？](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions)
+- [开源工具 vetter：针对攻击与 AI 爬虫流量的 IP 封禁清单](https://github.com/vetter-sh/vetter)
+- [2027 年 AI 预测：五点判断](https://www.ondruska.com/p/5-ai-predictions-for-2027)
+- ["AI 通过抹除种族来防止种族主义"：一个值得警惕的公平性范式](https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races)
 
 
 ## [2026-12-31 AI News 每日简报](/news/2026-12-31)
@@ -91,13 +108,3 @@ sidebar_position: 1
 - 暴露的服务器揭示 AI Agent 正在瞄准美国政府
 - 打造私人 AI HomeLab：本地化 AI 基础设施实践
 - 为 OpenAI 的"反资本主义诗人" AI Agent 辩护
-
-
-## [2026-12-25 AI News 每日简报](/news/2026-12-25)
-
-
-**2026-12-25** ｜ 3 条动态
-
-- Your AI Agents Need a Permission Slip. Who's Signing It?
-- The Threat from AI to the Infrastructure of Daily Life
-- Popular To-Do App Things Now Works with ChatGPT and Claude
