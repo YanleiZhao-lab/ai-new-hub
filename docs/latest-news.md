@@ -5,7 +5,24 @@ sidebar_position: 1
 
 # 📰 最新 AI 动态
 
-> 最后更新：2027-01-01 08:01 ｜ 自动聚合每日新闻简报
+> 最后更新：2027-01-02 08:01 ｜ 自动聚合每日新闻简报
+
+
+## [2027-01-02 AI News 每日简报](/news/2027-01-02)
+
+
+**2027-01-02** ｜ 10 条动态
+
+- [白宫协议落地：AI 实验室引入外部安全审计](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord)
+- [纽约州 AI 安全法生效：重大事故须 72 小时内上报](https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/)
+- [英国就业市场受 AI 冲击：编程岗位首当其冲](https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted)
+- [俄亥俄州立大学押注"AI 优先"教育](https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22)
+- [LLM 推理有多"饿"？能耗、水耗与碳足迹基准测试](https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/)
+- [NBER 论文：科研人员如何用 Claude 做 AI 科学发现](https://www.nber.org/papers/w36184)
+- [Rig：用 Rust 写 AI Agent 的框架，附编码 Agent](https://github.com/0xPlaygrounds/rig)
+- [OrcaReplay：给 AI Agent 加上"时间旅行"调试](https://github.com/Continuum-AI-Corp/OrcaReplay)
+- [Porkbun 用 AI 生成博客文章推广 .web 域名引争议](https://porkbun.com/tld/web)
+- [不想戒掉社交媒体？试着夺回你的信息流](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
 
 
 ## [2027-01-01 AI News 每日简报](/news/2027-01-01)
@@ -98,13 +115,3 @@ sidebar_position: 1
 
 **2026-12-27** ｜ 0 条动态
 
-
-
-## [2026-12-26 AI News 每日简报](/news/2026-12-26)
-
-
-**2026-12-26** ｜ 3 条动态
-
-- 暴露的服务器揭示 AI Agent 正在瞄准美国政府
-- 打造私人 AI HomeLab：本地化 AI 基础设施实践
-- 为 OpenAI 的"反资本主义诗人" AI Agent 辩护
